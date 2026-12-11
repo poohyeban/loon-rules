@@ -1,24 +1,24 @@
 {
   "outputs": {
     "AdGuard/Ad-Domain.list": {
-      "rules": 201792,
-      "sha256": "e603bbb051678aeacafac2d4f6a844c11be1b801525558e308cca6c47482a648"
+      "rules": 202169,
+      "sha256": "8dd7b07815a3b80ff6c76697f8416608f8fdbe31c3c058b6520cbf91d3ecd999"
     },
     "China/China-NoResolve.list": {
-      "rules": 26075,
-      "sha256": "243ba7ef4c5189f387bb6baef308dd4e5cd0f2dfbe8686ea5380e7f5b96383b2"
+      "rules": 26099,
+      "sha256": "ae3b41f6627f0341eb3061611c960745e649b05e6c39cffaa5431c4208fbe765"
     },
     "China/China.list": {
-      "rules": 26075,
-      "sha256": "bda90411a9d1ace6bc37c8cd59177a9e820aed4b19f3ee3d460c509b0e6d17ab"
+      "rules": 26099,
+      "sha256": "06a5308009b0a97307bf156299c8aba1a06edf0c53c8eb3b867ddfffeb3e6965"
     },
     "China/Sources/China-GeoIP-NoResolve.list": {
-      "rules": 19711,
-      "sha256": "6d6c5b28c6691918ed31e2764c9291041ecb6d681ee609b021ee85b025a897ae"
+      "rules": 19735,
+      "sha256": "8f36ee4e3a94bb3ec9c566df5f1f8c418438f0364c44735e456afa5e47bd237f"
     },
     "China/Sources/China-GeoIP.list": {
-      "rules": 19711,
-      "sha256": "e94536a2d0421268fa60961dbd339e5c6d5d2c22146e1c481368cfa0626cb09a"
+      "rules": 19735,
+      "sha256": "b34946a485dea32b36743a405063e7f6b304b1b1caa26180419542f8a914ea3b"
     },
     "China/Sources/China-v2fly-Domain.list": {
       "rules": 6849,
@@ -120,30 +120,30 @@
   },
   "upstreams": {
     "ASN.mmdb": {
-      "bytes": 9072552,
+      "bytes": 9076527,
       "database": {
-        "build_epoch": 1796631321,
+        "build_epoch": 1796804130,
         "ip_version": 6,
         "type": "GeoLite2-ASN"
       },
-      "sha256": "e7be72c17c70934e3b3fa8fd0d6a2f463ae264b5baaaa67ce18081cce8a6446b",
+      "sha256": "e8cede591d160c88646a255db7f25da9088bbc9fcf8a3301425e375da07f462b",
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-ASN.mmdb"
     },
     "Country.mmdb": {
-      "bytes": 3432868,
+      "bytes": 3406436,
       "database": {
-        "build_epoch": 1796421571,
+        "build_epoch": 1796752516,
         "ip_version": 6,
         "type": "GeoLite2-Country"
       },
-      "sha256": "d03d599838f0f3c6e10f0784882a63c990b0b78f57f5d1fbafb421f5a92908ec",
+      "sha256": "1d68d040664933d2282fa9acecdb972a88e1eb9bb88944043f14a9d8b3951f59",
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb"
     },
     "adguard.txt": {
-      "bytes": 4960766,
+      "bytes": 4969243,
       "compiler": "@adguard/hostlist-compiler v2.1.0",
-      "last_modified": "2026-12-10T10:11:27.303Z",
-      "sha256": "e5f18d4be3820f6f1377d614f6ffff8eb6fd2a466f6af5fabf85d1adf3aad022",
+      "last_modified": "2026-12-11T10:11:11.815Z",
+      "sha256": "1df0e82c2077cbc33cd2390342b4e0bfe15a07ab18a0a10a70cf40720662e0c1",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
     },
     "anthropic.txt": {
