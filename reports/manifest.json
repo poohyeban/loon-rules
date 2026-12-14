@@ -1,24 +1,24 @@
 {
   "outputs": {
     "AdGuard/Ad-Domain.list": {
-      "rules": 202824,
-      "sha256": "f80540bb9cd65a55a734e64920767c550d5a1b03f97a1c703e2e8ea23ab30803"
+      "rules": 200607,
+      "sha256": "552f6f8c722fc49586ca5d4ae91f8c3f2651e95a20fd1ce665c6e9584252dd28"
     },
     "China/China-NoResolve.list": {
-      "rules": 26099,
-      "sha256": "ae3b41f6627f0341eb3061611c960745e649b05e6c39cffaa5431c4208fbe765"
+      "rules": 26096,
+      "sha256": "9a4c056b3e8a49050b8aec7eb55a4afddd0b473ab6015a3c008ef77d85fd6ba6"
     },
     "China/China.list": {
-      "rules": 26099,
-      "sha256": "06a5308009b0a97307bf156299c8aba1a06edf0c53c8eb3b867ddfffeb3e6965"
+      "rules": 26096,
+      "sha256": "58624ebe7849b3b319a601718bc74c110cf43689391048bfcaf5e3f8c628192e"
     },
     "China/Sources/China-GeoIP-NoResolve.list": {
-      "rules": 19735,
-      "sha256": "8f36ee4e3a94bb3ec9c566df5f1f8c418438f0364c44735e456afa5e47bd237f"
+      "rules": 19732,
+      "sha256": "542f204f4dc8597726e6c359de425bb42c85f2ed1ba0555c956960ff1c83a418"
     },
     "China/Sources/China-GeoIP.list": {
-      "rules": 19735,
-      "sha256": "b34946a485dea32b36743a405063e7f6b304b1b1caa26180419542f8a914ea3b"
+      "rules": 19732,
+      "sha256": "40487b9df736f1535e45997ef069f91129f7ef4bb4316062ea431af73d54a6dd"
     },
     "China/Sources/China-v2fly-Domain.list": {
       "rules": 6849,
@@ -69,20 +69,20 @@
       "sha256": "ffe88edb443f2be5b3a9195dcd432994c01b5a8f1cf370a865e453f0134a8ed7"
     },
     "OpenAI/OpenAI-NoResolve.list": {
-      "rules": 890,
-      "sha256": "c54b3fb071ddba8b9a82fca7f4ec8719d392835a9a33adb7987d68e0589bf675"
+      "rules": 891,
+      "sha256": "2ef1d8c5ce0bb22704a659849c3497ecbe905e1090d81f7a38c7b3792e9d1f63"
     },
     "OpenAI/OpenAI.list": {
-      "rules": 890,
-      "sha256": "cd4b055c589ea5857494af36dc6ca53ad4de3a1ffc3508dddef9fb40cead1a9a"
+      "rules": 891,
+      "sha256": "94151cdeb3a069fc129c01ed7b05f1892bd3e3b2805f7dff9be0040b157dac59"
     },
     "OpenAI/Sources/OpenAI-ASN-IP-NoResolve.list": {
-      "rules": 3,
-      "sha256": "9aaea616dfbad0e449a27467f351dfb1841220a0a1f7fec17c3ec6578ae63834"
+      "rules": 4,
+      "sha256": "6ed7924ebf2ad921ca6e0d06ed40b29dbc89641e6c43a526f2d4409cea42537c"
     },
     "OpenAI/Sources/OpenAI-ASN-IP.list": {
-      "rules": 3,
-      "sha256": "7519f828ee7518134eaa87ce441d70865fb4c08b49c9430c6a25f5a5dc4864f5"
+      "rules": 4,
+      "sha256": "996f02a9e8c1cdebcc5367fe5f7c0a071b3b9791b7b393cc9b7d76c41e64c217"
     },
     "OpenAI/Sources/OpenAI-Official-Domain.list": {
       "rules": 7,
@@ -120,30 +120,30 @@
   },
   "upstreams": {
     "ASN.mmdb": {
-      "bytes": 9076527,
+      "bytes": 9078927,
       "database": {
-        "build_epoch": 1796804130,
+        "build_epoch": 1797149728,
         "ip_version": 6,
         "type": "GeoLite2-ASN"
       },
-      "sha256": "e8cede591d160c88646a255db7f25da9088bbc9fcf8a3301425e375da07f462b",
+      "sha256": "51dbd906de8e462645d4212176855d04af840f092030261e62341ca2194baae2",
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-ASN.mmdb"
     },
     "Country.mmdb": {
-      "bytes": 3406436,
+      "bytes": 3407355,
       "database": {
-        "build_epoch": 1796752516,
+        "build_epoch": 1797001109,
         "ip_version": 6,
         "type": "GeoLite2-Country"
       },
-      "sha256": "1d68d040664933d2282fa9acecdb972a88e1eb9bb88944043f14a9d8b3951f59",
+      "sha256": "77823b0aec653cbd3fe88dc234524c2468430593b6874023e44db83252d08dac",
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb"
     },
     "adguard.txt": {
-      "bytes": 4984055,
+      "bytes": 4930931,
       "compiler": "@adguard/hostlist-compiler v2.1.0",
-      "last_modified": "2026-12-13T08:13:45.133Z",
-      "sha256": "b999273fefc45ecec029407c6e4e5e58d9115bfb28cb6e3430b17c5111bb4f49",
+      "last_modified": "2026-12-14T08:16:29.815Z",
+      "sha256": "9b9e6fd5b6ab321a22b0dd6f55d3b0323ef3471e8b52e1bb858a18833f420202",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
     },
     "anthropic.txt": {
