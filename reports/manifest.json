@@ -1,28 +1,28 @@
 {
   "outputs": {
     "AdGuard/Ad-Domain.list": {
-      "rules": 206400,
-      "sha256": "83168a593ce7a2c9653b099730c0739da09ca252234cb24b01190ae31b79dcd0"
+      "rules": 206671,
+      "sha256": "59f9ee324576b546227db945122f8185004a764859af66485c69f4b0ba5ba54b"
     },
     "China/China-NoResolve.list": {
-      "rules": 26074,
-      "sha256": "9eedcf3ad9aa02172847fd7c9926b7770afcc93937a89be12efda5166495ca81"
+      "rules": 26288,
+      "sha256": "4b668f5e2a6b6ac98f52ca20533feca424052ebaa57d0455722746d191941795"
     },
     "China/China.list": {
-      "rules": 26074,
-      "sha256": "407fc7e1a977bf07de7e2c489333558c57dd4159e70a61e93fbec347cece9c05"
+      "rules": 26288,
+      "sha256": "0ce44493d876c263641d88acfa2228dbbefbd9adf097df45bd41ec10a41d6d03"
     },
     "China/Sources/China-GeoIP-NoResolve.list": {
-      "rules": 19708,
-      "sha256": "7c99027f17e4ece082c8cafd965ec7f170dbdbf447f1f880f95a09724ff27a4a"
+      "rules": 19920,
+      "sha256": "47e05049eadfce1f445eb23989776c9e0e4582cc598436f252867c2f589a61f6"
     },
     "China/Sources/China-GeoIP.list": {
-      "rules": 19708,
-      "sha256": "4a29c8f5a39b1704ac47c54e29c9157f63652ca1e76fb728e6f6f4093d9146f6"
+      "rules": 19920,
+      "sha256": "aa8bc7bc33ba28642558edd8868e40be5da16bc6ca1d7e1c06c3ea20dd9e82fe"
     },
     "China/Sources/China-v2fly-Domain.list": {
-      "rules": 6851,
-      "sha256": "39fdcbc516806449e1e26b14476bed07268366eb809204ab937513c1aedeee72"
+      "rules": 6853,
+      "sha256": "d873a4d92fe2959684ed08ff934b250b08189b091a9b5ccb1dd585ff55ba3122"
     },
     "Claude/Claude-NoResolve.list": {
       "rules": 24,
@@ -120,64 +120,64 @@
   },
   "upstreams": {
     "ASN.mmdb": {
-      "bytes": 9112934,
+      "bytes": 9102372,
       "database": {
-        "build_epoch": 1797408946,
+        "build_epoch": 1797581740,
         "ip_version": 6,
         "type": "GeoLite2-ASN"
       },
-      "sha256": "f539e23a2dfedeecfafe85b188fe22e647352dd3760f469d709f3ce2e7f2ea8e",
+      "sha256": "db30ca4668ceedfa6801c8df1423a28d85426c6f11fbf5fda92cbfdcf12308c7",
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-ASN.mmdb"
     },
     "Country.mmdb": {
-      "bytes": 3405558,
+      "bytes": 3422980,
       "database": {
-        "build_epoch": 1797307088,
+        "build_epoch": 1797568537,
         "ip_version": 6,
         "type": "GeoLite2-Country"
       },
-      "sha256": "9b4005b7b5ffc2d5dc30cf61cac28785b84190b187cc5236052b0c7fbb29947c",
+      "sha256": "de67280f64400fb01000c536aa32a0df09c97430b8e3bd13a7611c0d0bbb5fbd",
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb"
     },
     "adguard.txt": {
-      "bytes": 5073025,
+      "bytes": 5079045,
       "compiler": "@adguard/hostlist-compiler v2.1.0",
-      "last_modified": "2026-12-19T00:20:57.393Z",
-      "sha256": "1266f22d77ecfdda847bcdaa2d765ad6e53a5112fc01d5b9d6887ba4855e2f74",
+      "last_modified": "2026-12-19T22:07:53.122Z",
+      "sha256": "94784f5d9723aece1d342d4259033f467f739b1428f6304961fe4a4ef75f3730",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
     },
     "anthropic.txt": {
       "bytes": 494,
-      "commit": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
-      "resolved_url": "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/anthropic",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "resolved_url": "https://raw.githubusercontent.com/v2fly/domain-list-community/eed93f0164d3309ec4e987dbac484223820e1b14/data/anthropic",
       "sha256": "59ad6a25a6d9759995777fe98f2cf30675199fad00546a0ffe027b95ec0776f0",
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/anthropic"
     },
     "cn.txt": {
-      "bytes": 142902,
-      "commit": "53c0785aa1e3fa2b80f57fd90a20be4ebe743b3a",
-      "resolved_url": "https://raw.githubusercontent.com/v2fly/domain-list-community/53c0785aa1e3fa2b80f57fd90a20be4ebe743b3a/cn.txt",
-      "sha256": "9c57b46dd4cc7e2cde6cd195a712a2d6643235e878416102ae06add55f73184b",
+      "bytes": 142945,
+      "commit": "05a127494899b17952c1ca1bc62fbd655a2cf3bd",
+      "resolved_url": "https://raw.githubusercontent.com/v2fly/domain-list-community/05a127494899b17952c1ca1bc62fbd655a2cf3bd/cn.txt",
+      "sha256": "9215511200d626b94add59d0499361c20de2b983cdf2eca011ca876ff0d230ba",
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/release/cn.txt"
     },
     "facebook.txt": {
       "bytes": 6391,
-      "commit": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
-      "resolved_url": "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/facebook",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "resolved_url": "https://raw.githubusercontent.com/v2fly/domain-list-community/eed93f0164d3309ec4e987dbac484223820e1b14/data/facebook",
       "sha256": "bd860c04a95c82afa1aa86c166a50eb561a952c6915257f941fa6d58a0431da9",
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/facebook"
     },
     "instagram.txt": {
       "bytes": 1326,
-      "commit": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
-      "resolved_url": "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/instagram",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "resolved_url": "https://raw.githubusercontent.com/v2fly/domain-list-community/eed93f0164d3309ec4e987dbac484223820e1b14/data/instagram",
       "sha256": "e392526b75e27218f874590d0db99b5e009fb0b7679095f0eac48a4ee3fb6413",
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/instagram"
     },
     "openai.txt": {
       "bytes": 906,
-      "commit": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
-      "resolved_url": "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/openai",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "resolved_url": "https://raw.githubusercontent.com/v2fly/domain-list-community/eed93f0164d3309ec4e987dbac484223820e1b14/data/openai",
       "sha256": "9854a28b246aa62bf7afe361c17da1e35cea832728920090551edf3a132791b0",
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/openai"
     },
@@ -196,8 +196,8 @@
     },
     "whatsapp.txt": {
       "bytes": 303,
-      "commit": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
-      "resolved_url": "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/whatsapp",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+      "resolved_url": "https://raw.githubusercontent.com/v2fly/domain-list-community/eed93f0164d3309ec4e987dbac484223820e1b14/data/whatsapp",
       "sha256": "62def09a533350c9e5259d1d498ed1da1689ff174f436f51c065260f21f037d2",
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/whatsapp"
     }
