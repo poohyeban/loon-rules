@@ -1,8 +1,8 @@
 {
   "outputs": {
     "AdGuard/Ad-Domain.list": {
-      "rules": 207499,
-      "sha256": "f675a1db5d8532203c8777a376fb5f3ce8ea8cd3cec1e6ec0947cc5f82aed1b9"
+      "rules": 207842,
+      "sha256": "43b1107054226f7d752f75f5c815167254e88eabe88cd653d50a3112d8d4adc1"
     },
     "China/China-NoResolve.list": {
       "rules": 26290,
@@ -70,19 +70,19 @@
     },
     "OpenAI/OpenAI-NoResolve.list": {
       "rules": 892,
-      "sha256": "93b154570d6c394d2c9880268b94023890330a0c8bb8613cb12c08af6e0aa33c"
+      "sha256": "14fbfdf69d09b3150e648d736447f33916fba805a290992fc68b2b2a9ff84c6c"
     },
     "OpenAI/OpenAI.list": {
       "rules": 892,
-      "sha256": "45ddd0564eb543880d47e9eef15598b5dfe14e23e101c80c15a93578c9109e5f"
+      "sha256": "58a130fdf26f89c4695d73255c678d4cd8f77f40ebff71b014d53e7538b8fa6c"
     },
     "OpenAI/Sources/OpenAI-ASN-IP-NoResolve.list": {
       "rules": 4,
-      "sha256": "6ed7924ebf2ad921ca6e0d06ed40b29dbc89641e6c43a526f2d4409cea42537c"
+      "sha256": "65185bc80b524e71ed8c70e08af88fd3616ff1bb7eae308dfc1fcf026c3f723b"
     },
     "OpenAI/Sources/OpenAI-ASN-IP.list": {
       "rules": 4,
-      "sha256": "996f02a9e8c1cdebcc5367fe5f7c0a071b3b9791b7b393cc9b7d76c41e64c217"
+      "sha256": "883ff2cca20e5da932d0fe26265e64afa7d236c703b908fb63627c5667f41679"
     },
     "OpenAI/Sources/OpenAI-Official-Domain.list": {
       "rules": 7,
@@ -120,13 +120,13 @@
   },
   "upstreams": {
     "ASN.mmdb": {
-      "bytes": 9102372,
+      "bytes": 9090977,
       "database": {
-        "build_epoch": 1797581740,
+        "build_epoch": 1797840944,
         "ip_version": 6,
         "type": "GeoLite2-ASN"
       },
-      "sha256": "db30ca4668ceedfa6801c8df1423a28d85426c6f11fbf5fda92cbfdcf12308c7",
+      "sha256": "f406b8f3273f39cb53432309a71d2ca1d8ca77d981720f944733b37f321459b3",
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-ASN.mmdb"
     },
     "Country.mmdb": {
@@ -140,10 +140,10 @@
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb"
     },
     "adguard.txt": {
-      "bytes": 5097623,
+      "bytes": 5105405,
       "compiler": "@adguard/hostlist-compiler v2.1.0",
-      "last_modified": "2026-12-22T02:12:35.673Z",
-      "sha256": "c7dc6e49f1995b76aba50a21219be471248d67c68078ba3587263c405b98a5f5",
+      "last_modified": "2026-12-23T00:21:45.830Z",
+      "sha256": "9b68cd95acdb0e8844065cc68a3f54f5a6440c6dc7c15aec6f4158406d1a2d9b",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
     },
     "anthropic.txt": {
